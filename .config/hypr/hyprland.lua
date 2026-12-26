@@ -1,15 +1,9 @@
 -- MONITOR(S) --
 
 hl.monitor({
-	output = 'DP-4',
-	mode = '2560x1440@143.97Hz',
+	output = 'HDMI-A-1',
+	mode = '3840x2160@144.05Hz',
 	position = '0x0',
-	scale = 'auto',
-})
-hl.monitor({
-	output = 'HDMI-A-2',
-	mode = '1920x1080@59.94Hz',
-	position = '2560x0',
 	scale = 'auto',
 })
 
