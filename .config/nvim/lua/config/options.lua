@@ -89,7 +89,7 @@ o.splitright = true
 o.updatetime = 250
 
 -- spelling
-o.spellsuggest = 'best, 9'
+o.spellsuggest = {'best', '9'}
 
 -- add binaries installed by mason.nvim to path
 local is_windows = vim.fn.has "win32" ~= 0
