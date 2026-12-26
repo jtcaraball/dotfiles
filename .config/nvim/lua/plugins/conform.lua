@@ -9,7 +9,14 @@ return {
 			javascript = { 'prettier' },
 			typescript = { 'prettier' },
 			typescriptreact = { 'prettier' },
-			python = { 'autopep8' },
+			python = {
+				-- Fix auto-fixable lint errors
+				'ruff_fix',
+				-- Organize imports
+				'ruff_organize_imports',
+				-- Run the ruff formatter
+				'ruff_format',
+			},
 			sql = { 'pg_format' },
 			typst = { 'typstyle' }
 		},
